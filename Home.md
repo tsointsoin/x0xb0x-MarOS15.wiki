@@ -1,1 +1,0 @@
-Welcome to the x0xb0x-MarOS15 wiki!
